@@ -18,52 +18,52 @@
 | 2 | - | Tidy House: Clean Room Sort | Shycheese |
 | 3 | - | Chess.com - Play and Learn | Chess.com |
 | 4 | - | Block Out! - Color Sort Puzzle | Grand Games A.Ş. |
-| 5 | - | Magic Sort! | Grand Games A.Ş. |
-| 6 | - | Meowdoku! | Oakever Games |
-| 7 | - | Sort Streak: Color Puzzle | Oakever Games |
-| 8 | - | Vita Mahjong | Vita Studio |
-| 9 | - | Sled Surfers | Crazy Labs |
-| 10 | - | Bus Fever Party! | Lumi Games |
-| 11 | - | Roblox | Roblox Corporation |
+| 5 | - | Meowdoku! | Oakever Games |
+| 6 | - | Magic Sort! | Grand Games A.Ş. |
+| 7 | - | Roblox | Roblox Corporation |
+| 8 | - | Sort Streak: Color Puzzle | Oakever Games |
+| 9 | - | Vita Mahjong | Vita Studio |
+| 10 | - | Sled Surfers | Crazy Labs |
+| 11 | - | Bus Fever Party! | Lumi Games |
 | 12 | - | Hole It 3D | SUPERSONIC STUDIOS LTD |
-| 13 | - | Word Tiles - Relaxing Puzzle | Agave Games |
-| 14 | - | Block Blast！ | Hungry Studio |
-| 15 | - | Mahjong Clash: Win Real Cash | Aviagames Inc. |
-| 16 | - | Yarn Loop: Knit Puzzle | Combo Games |
-| 17 | - | Mahjong Blast | Nebula Studio |
-| 18 | - | Township | Playrix |
-| 19 | - | Fortnite | Epic Games Inc. |
-| 20 | - | Pocket Sort: Coin Merge Puzzle | SayGames LTD |
-| 21 | - | Bus Traffic Fever! | GOODROID,Inc. |
+| 13 | - | Township | Playrix |
+| 14 | - | Fortnite | Epic Games Inc. |
+| 15 | - | Pocket Sort: Coin Merge Puzzle | SayGames LTD |
+| 16 | - | Block Blast！ | Hungry Studio |
+| 17 | - | Word Tiles - Relaxing Puzzle | Agave Games |
+| 18 | - | Mahjong Clash: Win Real Cash | Aviagames Inc. |
+| 19 | - | Shoot & Hide | Crazy Labs |
+| 20 | - | Mahjong Blast | Nebula Studio |
+| 21 | - | Yarn Loop: Knit Puzzle | Combo Games |
 | 22 | - | Slice Away! - Physics Puzzle | Pickcel Games |
-| 23 | - | Gossip Harbor®: Merge & Story | Microfun Limited |
-| 24 | - | Shoot & Hide | Crazy Labs |
-| 25 | - | MONOPOLY GO! | Scopely, Inc. |
-| 26 | - | Coin Bounce! | Mobsmile Games |
-| 27 | - | Hexa Word! | Agave Plus |
+| 23 | - | MONOPOLY GO! | Scopely, Inc. |
+| 24 | - | Bus Traffic Fever! | GOODROID,Inc. |
+| 25 | - | Magic Tiles 3™: Piano Game | Amanotes Pte. Ltd. |
+| 26 | - | Gossip Harbor®: Merge & Story | Microfun Limited |
+| 27 | - | Cube Smash - Puzzle Game | Combo Games |
 | 28 | - | Woodoku Blast: Block Puzzle | Tripledot Studios |
-| 29 | - | Cube Smash - Puzzle Game | Combo Games |
-| 30 | - | Amaze GO!™ | Oakever Games |
+| 29 | - | Amaze GO!™ | Oakever Games |
+| 30 | - | Paper.io 2 | Voodoo |
 | 31 | - | Colorever: Gem Art Puzzle | Oakever Games |
-| 32 | - | Mahjong Rumble: Win Real Cash | Aviagames Inc. |
-| 33 | - | Magic Tiles 3™: Piano Game | Amanotes Pte. Ltd. |
-| 34 | - | 82-0.com | Vaulty Studios Inc. |
-| 35 | - | Top Lords | GAME SPARK PTE. LTD. |
-| 36 | - | Happy Tidy Room! | Superboost Soft Limited |
-| 37 | - | Paper.io 2 | Voodoo |
+| 32 | - | Coin Bounce! | Mobsmile Games |
+| 33 | - | Hexa Word! | Agave Plus |
+| 34 | - | Subway Surfers | Sybo Games ApS |
+| 35 | - | Mahjong Rumble: Win Real Cash | Aviagames Inc. |
+| 36 | - | Top Lords | GAME SPARK PTE. LTD. |
+| 37 | - | 82-0.com | Vaulty Studios Inc. |
 | 38 | - | Tang Luck: Casino Slots | SpinShift Limited |
 | 39 | - | Whiteout Survival | Century Games Pte. Ltd. |
-| 40 | - | Subway Surfers | Sybo Games ApS |
-| 41 | - | Word Jam - Screw Puzzle | Zego Global Pte Ltd |
-| 42 | - | Glow Fashion Idol | Crazy Labs |
+| 40 | - | Call of Duty®: Mobile | Activision Publishing, Inc. |
+| 41 | - | Happy Tidy Room | Superboost Soft Limited |
+| 42 | - | Last Combat: Z Shooter | PIXEL KING PTE. LTD. |
 | 43 | - | Solitaire Associations Journey | Hitapps Games LTD |
-| 44 | - | Royal Kingdom | Dream Games |
+| 43 | - | Smash Fest! | Flow Games Bilisim Yazilim ve Pazarlama Anonim Sirketi |
+| 44 | - | Glow Fashion Idol | Crazy Labs |
 | 45 | - | Packz | Packz |
+| 45 | - | Candy Crush Saga | King |
 | 46 | - | Rotate Rings | Nebula Studio |
-| 47 | - | Call of Duty®: Mobile | Activision Publishing, Inc. |
-| 48 | - | Colony Flow! | ABI GLOBAL LTD. |
-| 49 | - | Tasty Travels: Merge Game | Century Games Pte. Ltd. |
-| 50 | - | Amochiroom Puzzle - Room Sort | 红霞 李 |
+| 46 | - | Imposter Game - Party Edition | Sven Vucak |
+| 47 | - | 8 Ball Pool™ | Miniclip.com |
 
 ## 🔥 上升最快 Top 5
 
