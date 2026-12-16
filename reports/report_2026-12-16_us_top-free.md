@@ -16,54 +16,54 @@
 | --- | --- | --- | --- |
 | 1 | - | Tidy Room! | Circle Games |
 | 2 | - | Tidy House: Clean Room Sort | Shycheese |
-| 3 | - | Block Out! - Color Sort Puzzle | Grand Games A.Ş. |
-| 4 | - | Chess.com - Play and Learn | Chess.com |
+| 3 | - | Chess.com - Play and Learn | Chess.com |
+| 4 | - | Block Out! - Color Sort Puzzle | Grand Games A.Ş. |
 | 5 | - | Meowdoku! | Oakever Games |
 | 6 | - | Magic Sort! | Grand Games A.Ş. |
-| 7 | - | Silver Palace | ELEMENTA GAMES PTE. LTD. |
-| 8 | - | Roblox | Roblox Corporation |
-| 9 | - | Bus Fever Party! | Lumi Games |
-| 10 | - | Sort Streak: Color Puzzle | Oakever Games |
-| 11 | - | Vita Mahjong | Vita Studio |
+| 7 | - | Vita Mahjong | Vita Studio |
+| 8 | - | Bus Fever Party! | Lumi Games |
+| 9 | - | Sort Streak: Color Puzzle | Oakever Games |
+| 10 | - | Roblox | Roblox Corporation |
+| 11 | - | Hole It 3D | SUPERSONIC STUDIOS LTD |
 | 12 | - | Township | Playrix |
 | 13 | - | Sled Surfers | Crazy Labs |
 | 14 | - | Slice Away! - Physics Puzzle | Pickcel Games |
-| 15 | - | Hole It 3D | SUPERSONIC STUDIOS LTD |
+| 15 | - | Silver Palace | ELEMENTA GAMES PTE. LTD. |
 | 16 | - | Block Blast！ | Hungry Studio |
 | 17 | - | Shoot & Hide | Crazy Labs |
 | 18 | - | Mahjong Clash: Win Real Cash | Aviagames Inc. |
 | 19 | - | Yarn Loop: Knit Puzzle | Combo Games |
-| 20 | - | Mahjong Blast | Nebula Studio |
+| 20 | - | Light Wars AR: Laser Tag Party | Sunbird Creative Labs LLC |
 | 21 | - | Gossip Harbor®: Merge & Story | Microfun Limited |
-| 22 | - | Fortnite | Epic Games Inc. |
-| 23 | - | Hexa Word! | Agave Plus |
-| 24 | - | MONOPOLY GO! | Scopely, Inc. |
-| 25 | - | Magic Tiles 3™: Piano Game | Amanotes Pte. Ltd. |
-| 26 | - | Word Tiles - Relaxing Puzzle | Agave Games |
-| 27 | - | Cube Smash - Puzzle Game | Combo Games |
-| 28 | - | That’s My Seat – Logic Puzzle | ROOFTOP GAMES OYUN TEKNOLOJILERI ANONIM SIRKETI |
-| 29 | - | Paper.io 2 | Voodoo |
-| 30 | - | Amaze GO!™ | Oakever Games |
-| 31 | - | Colorever: Gem Art Puzzle | Oakever Games |
-| 32 | - | Coin Bounce! | Mobsmile Games |
-| 33 | - | Bus Traffic Fever! | GOODROID,Inc. |
-| 34 | - | Woodoku Blast: Block Puzzle | Tripledot Studios |
+| 22 | - | Mahjong Blast | Nebula Studio |
+| 23 | - | Cube Smash - Puzzle Game | Combo Games |
+| 24 | - | Magic Tiles 3™: Piano Game | Amanotes Pte. Ltd. |
+| 25 | - | Fortnite | Epic Games Inc. |
+| 26 | - | MONOPOLY GO! | Scopely, Inc. |
+| 27 | - | Hexa Word! | Agave Plus |
+| 28 | - | Colorever: Gem Art Puzzle | Oakever Games |
+| 29 | - | Amaze GO!™ | Oakever Games |
+| 30 | - | Word Tiles - Relaxing Puzzle | Agave Games |
+| 31 | - | Woodoku Blast: Block Puzzle | Tripledot Studios |
+| 32 | - | That’s My Seat – Logic Puzzle | ROOFTOP GAMES OYUN TEKNOLOJILERI ANONIM SIRKETI |
+| 33 | - | Paper.io 2 | Voodoo |
+| 34 | - | Bus Traffic Fever! | GOODROID,Inc. |
 | 35 | - | Mahjong Rumble: Win Real Cash | Aviagames Inc. |
-| 36 | - | Word Eden: Relaxing Puzzles | GlimmerJoy Limited |
-| 37 | - | Happy Tidy Room | Superboost Soft Limited |
-| 38 | - | Subway Surfers | Sybo Games ApS |
+| 36 | - | Glow Fashion Idol | Crazy Labs |
+| 37 | - | Word Eden: Relaxing Puzzles | GlimmerJoy Limited |
+| 38 | - | Happy Tidy Room | Superboost Soft Limited |
 | 39 | - | Street League Football | Hues House LLC |
-| 40 | - | Warline: Sniper Squad | Powerfantasy |
-| 41 | - | Light Wars AR: Laser Tag Party | Sunbird Creative Labs LLC |
-| 42 | - | Glow Fashion Idol | Crazy Labs |
+| 39 | - | Pixel Flow! | Loom Games Oyun Yazilim ve Pazarlama Anonim Sirketi |
+| 40 | - | Tang Luck: Casino Slots | SpinShift Limited |
+| 41 | - | Subway Surfers | Sybo Games ApS |
+| 42 | - | Sunday City: Life Simulator | Kefir |
 | 43 | - | Last Combat: Z Shooter | PIXEL KING PTE. LTD. |
-| 44 | - | Tang Luck: Casino Slots | SpinShift Limited |
+| 43 | - | Sand Blocks: Drop Puzzle | Rollic Games |
+| 44 | - | Warline: Sniper Squad | Powerfantasy |
 | 45 | - | Mob Control | Voodoo |
+| 45 | - | Colony Flow! | ABI GLOBAL LTD. |
+| 46 | - | Coin Bounce! | Mobsmile Games |
 | 46 | - | Whiteout Survival | Century Games Pte. Ltd. |
-| 47 | - | Sand Blocks: Drop Puzzle | Rollic Games |
-| 48 | - | Maze Out! - Tap Puzzle | Grand Games A.Ş. |
-| 49 | - | Pixel Flow! | Loom Games Oyun Yazilim ve Pazarlama Anonim Sirketi |
-| 50 | - | Rotate Rings | Nebula Studio |
 
 ## 🔥 上升最快 Top 5
 

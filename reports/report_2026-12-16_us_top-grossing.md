@@ -14,56 +14,56 @@
 
 | 游戏榜排名 | 总榜排名 | 应用名称 | 开发者 |
 | --- | --- | --- | --- |
-| 1 | 12 | Roblox | Roblox Corporation |
-| 2 | 14 | Royal Match | Dream Games |
-| 3 | 15 | Gossip Harbor®: Merge & Story | Microfun Limited |
-| 4 | 22 | MONOPOLY GO! | Scopely, Inc. |
-| 5 | 24 | Candy Crush Saga | King |
-| 6 | 31 | Royal Kingdom | Dream Games |
-| 7 | 37 | Kingshot | Century Games Pte. Ltd. |
-| 8 | 38 | Whiteout Survival | Century Games Pte. Ltd. |
-| 9 | 44 | Last War:Survival | FUNFLY PTE. LTD. |
-| 10 | 49 | Township | Playrix |
-| 11 | 51 | Free Fire x NARUTO SHIPPUDEN | GARENA INTERNATIONAL I PRIVATE LIMITED |
-| 12 | 53 | Gardenscapes | Playrix |
-| 13 | 54 | Evony | TOP GAMES INC. |
-| 14 | 55 | Toon Blast | Peak Games |
-| 15 | 65 | Last Z: Survival Shooter | Omnilojo Pte Ltd |
-| 16 | 66 | Pokémon GO | Scopely Explore, Inc. |
-| 17 | 67 | Tasty Travels: Merge Game | Century Games Pte. Ltd. |
-| 18 | 68 | NYT Games: Wordle & Crossword | The New York Times Company |
-| 19 | 69 | Jelly Busters: Puzzle Game | Moon Active |
-| 20 | 70 | Colony Flow! | ABI GLOBAL LTD. |
-| 21 | 80 | DRAGON BALL Z DOKKAN BATTLE | Bandai Namco Entertainment Inc. |
-| 22 | 81 | Match Factory! | Peak Games |
-| 23 | 82 | Pixel Flow! | Loom Games Oyun Yazilim ve Pazarlama Anonim Sirketi |
-| 24 | 83 | Homescapes: Cafe Makeover | Playrix |
-| 25 | 88 | Coin Master | Moon Active |
-| 26 | 90 | Total Battle: War Strategy | Scorewarrior |
-| 27 | 94 | Bus Traffic Fever! | GOODROID,Inc. |
-| 28 | 95 | Magic Sort! | Grand Games A.Ş. |
-| 29 | 97 | Lightning Link Casino Slots | Product Madness |
-| 30 | 98 | Disney Solitaire | SuperPlay |
-| 31 | 99 | Block Out! - Color Sort Puzzle | Grand Games A.Ş. |
-| 32 | - | Hole It 3D | SUPERSONIC STUDIOS LTD |
-| 33 | - | Yarn Loop: Knit Puzzle | Combo Games |
-| 34 | - | Fishdom | Playrix |
-| 35 | - | Screwdom | Zego Global Pte Ltd |
-| 36 | - | Tidy Room! | Circle Games |
-| 37 | - | Dark War:Survival | Omnilojo Pte Ltd |
-| 38 | - | Jackpot Party - Casino Slots | Phantom EFX, Inc. |
-| 39 | - | Merge Cooking® | Happibits |
-| 40 | - | Solitaire Associations Journey | Hitapps Games LTD |
-| 41 | - | Lordrush | Century Games Innovation Pte. Ltd. |
-| 42 | - | Butcher Hero: Monster Idle RPG | MULTICAST GAMES LIMITED |
-| 43 | - | Cashman Casino Slots Games | Product Madness |
-| 44 | - | Call of Duty®: Mobile | Activision Publishing, Inc. |
-| 45 | - | Flambé®: Merge and Cook | Microfun Limited |
+| 1 | 9 | Royal Match | Dream Games |
+| 2 | 10 | Roblox | Roblox Corporation |
+| 3 | 11 | MONOPOLY GO! | Scopely, Inc. |
+| 4 | 12 | Gossip Harbor®: Merge & Story | Microfun Limited |
+| 5 | 20 | Candy Crush Saga | King |
+| 6 | 26 | Pokémon TCG Pocket | The Pokemon Company |
+| 7 | 27 | Royal Kingdom | Dream Games |
+| 8 | 30 | Kingshot | Century Games Pte. Ltd. |
+| 9 | 32 | Genshin Impact | COGNOSPHERE PTE. LTD. |
+| 10 | 34 | Whiteout Survival | Century Games Pte. Ltd. |
+| 11 | 41 | Free Fire: Winterlands | GARENA INTERNATIONAL I PRIVATE LIMITED |
+| 12 | 47 | Township | Playrix |
+| 13 | 48 | Last War:Survival | FUNFLY PTE. LTD. |
+| 14 | 49 | Gardenscapes | Playrix |
+| 15 | 51 | Toon Blast | Peak Games |
+| 16 | 57 | Last Z: Survival Shooter | Omnilojo Pte Ltd |
+| 17 | 60 | Jelly Busters: Puzzle Game | Moon Active |
+| 18 | 61 | Pokémon GO | Scopely Explore, Inc. |
+| 19 | 62 | Colony Flow! | ABI GLOBAL LTD. |
+| 20 | 65 | Tasty Travels: Merge Game | Century Games Pte. Ltd. |
+| 21 | 68 | Match Factory! | Peak Games |
+| 22 | 69 | Pixel Flow! | Loom Games Oyun Yazilim ve Pazarlama Anonim Sirketi |
+| 23 | 71 | Homescapes: Cafe Makeover | Playrix |
+| 24 | 73 | Star Wars™: Galaxy of Heroes | Electronic Arts |
+| 25 | 74 | NYT Games: Wordle & Crossword | The New York Times Company |
+| 26 | 78 | Lightning Link Casino Slots | Product Madness |
+| 27 | 80 | Bus Traffic Fever! | GOODROID,Inc. |
+| 28 | 81 | Coin Master | Moon Active |
+| 29 | 83 | Magic Sort! | Grand Games A.Ş. |
+| 30 | 84 | Block Out! - Color Sort Puzzle | Grand Games A.Ş. |
+| 31 | 85 | Hole It 3D | SUPERSONIC STUDIOS LTD |
+| 32 | 87 | Disney Solitaire | SuperPlay |
+| 33 | 88 | Yarn Loop: Knit Puzzle | Combo Games |
+| 34 | 89 | Total Battle: War Strategy | Scorewarrior |
+| 35 | 92 | Tidy Room! | Circle Games |
+| 36 | 93 | DRAGON BALL Z DOKKAN BATTLE | Bandai Namco Entertainment Inc. |
+| 37 | 97 | Screwdom | Zego Global Pte Ltd |
+| 38 | 98 | Evony | TOP GAMES INC. |
+| 39 | 99 | Fishdom | Playrix |
+| 40 | - | Cashman Casino Slots Games | Product Madness |
+| 41 | - | Merge Cooking® | Happibits |
+| 42 | - | Solitaire Associations Journey | Hitapps Games LTD |
+| 43 | - | Jackpot Party - Casino Slots | Phantom EFX, Inc. |
+| 44 | - | Butcher Hero: Monster Idle RPG | MULTICAST GAMES LIMITED |
+| 45 | - | Call of Duty®: Mobile | Activision Publishing, Inc. |
+| 46 | - | Dark War:Survival | Omnilojo Pte Ltd |
 | 46 | - | Chess.com - Play and Learn | Chess.com |
-| 47 | - | Candy Crush Soda Saga | King |
+| 47 | - | Lordrush | Century Games Innovation Pte. Ltd. |
+| 48 | - | Flambé®: Merge and Cook | Microfun Limited |
 | 48 | - | Clash of Clans | Supercell |
-| 49 | - | Umamusume: Pretty Derby | Cygames, Inc. |
-| 50 | - | Top Lords | GAME SPARK PTE. LTD. |
 
 ## 🔥 上升最快 Top 5
 
